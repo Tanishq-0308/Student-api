@@ -1,6 +1,19 @@
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+*.test
+
+*.out
+
+
+
 .env
 
 go.work
 go.work.sum
 
 storage
+/config
